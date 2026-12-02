@@ -1,8 +1,8 @@
 cask "prismalens-app" do
-  version "0.5.7"
-  sha256 "2a4f0b293ba65a80a1333da82264029be358a393b7efe51d12fd3b063f3728c3"
+  version "0.5.8"
+  sha256 "e7a118abd5e6474b97f719e1704e9a44d54d92cc20128bdcf7f594c6df7b9d48"
 
-  url "https://github.com/prismalens/prismalens/releases/download/v0.5.7/PrismaLens-macOS-ARM64-unsigned.zip"
+  url "https://github.com/prismalens/prismalens/releases/download/v0.5.8/PrismaLens-macOS-ARM64-unsigned.zip"
   name "PrismaLens"
   desc "Desktop app for PrismaLens: investigates a firing alert with your coding agent"
   homepage "https://prismalens.io"

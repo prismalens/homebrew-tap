@@ -1,28 +1,28 @@
 class Prismalens < Formula
   desc "Investigates a firing alert with your coding agent and returns ordered evidence"
   homepage "https://prismalens.io"
-  version "0.5.9"
+  version "0.5.10"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/prismalens/prismalens/releases/download/v0.5.9/prismalens-0.5.9-darwin-arm64.tar.gz"
-      sha256 "585a85f7b000c7672b8d6e0ea9a195b1209242638cc3433e36a3b9d27d903c25"
+      url "https://github.com/prismalens/prismalens/releases/download/v0.5.10/prismalens-0.5.10-darwin-arm64.tar.gz"
+      sha256 "4ed665c6fe3b9676665143dac9bdf46aa8cd4638df14a28e8fb1d7f0a0379b08"
     end
     on_intel do
-      url "https://github.com/prismalens/prismalens/releases/download/v0.5.9/prismalens-0.5.9-darwin-x64.tar.gz"
-      sha256 "0ab5dbc3a22612790c8acd4134e1acc92309c20bd0e52e4bc95d9e1ae06b7174"
+      url "https://github.com/prismalens/prismalens/releases/download/v0.5.10/prismalens-0.5.10-darwin-x64.tar.gz"
+      sha256 "7fe827c32c5a3f5d63042599ad6563cce4c8bb12b83288be75900db59e21f3aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/prismalens/prismalens/releases/download/v0.5.9/prismalens-0.5.9-linux-arm64.tar.gz"
-      sha256 "5d5b8eaa12c653a8604a4637bacfc2fe85a6d97041f9d6f1512a524dec57ae82"
+      url "https://github.com/prismalens/prismalens/releases/download/v0.5.10/prismalens-0.5.10-linux-arm64.tar.gz"
+      sha256 "77fb01d7aba92af52dd4070f6049b472cf650f4b50131ecb91f54ddffb11046f"
     end
     on_intel do
-      url "https://github.com/prismalens/prismalens/releases/download/v0.5.9/prismalens-0.5.9-linux-x64.tar.gz"
-      sha256 "65c89ecc91056216710c97da4fca0a9b76bd19d3c3080f5a191f55d34ac6b95d"
+      url "https://github.com/prismalens/prismalens/releases/download/v0.5.10/prismalens-0.5.10-linux-x64.tar.gz"
+      sha256 "d07807e9d5788dd9df219337947e4076ad34f6c0f5f805a6998dd14ecf0436f1"
     end
   end
 
